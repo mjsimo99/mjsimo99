@@ -83,6 +83,7 @@
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamedaminemajidi.dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-mjsimo99-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mjsimo99?tab=repositories)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/mohamed70356781)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-amine-majidi)
