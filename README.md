@@ -101,13 +101,13 @@ I'm passionate about software engineering, problem-solving, AI-powered applicati
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mjsimo99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&locale=en" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mjsimo99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mjsimo99&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&locale=en" alt="Top languages" />
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mjsimo99&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mjsimo99&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=mjsimo99&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
 </div>
 
