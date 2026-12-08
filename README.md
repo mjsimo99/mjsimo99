@@ -97,17 +97,23 @@ I'm passionate about software engineering, problem-solving, AI-powered applicati
 <br/>
 
 <!-- ============ STATS ============ -->
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mjsimo99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mjsimo99&theme=tokyonight" alt="Contribution Graph" />
 
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mjsimo99&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mjsimo99&theme=tokyonight" alt="GitHub Stats" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mjsimo99&theme=tokyonight" alt="Top Languages" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mjsimo99&theme=tokyonight" alt="Most Used Languages" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mjsimo99&theme=tokyonight&utcOffset=1" alt="Productive Time" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mjsimo99&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<img width="98%" src="https://streak-stats.demolab.com/?user=mjsimo99&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
 </div>
 
