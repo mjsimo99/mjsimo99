@@ -9,6 +9,10 @@
 
 <br/><br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamedaminemajidi.dev/)
+
+<br/><br/>
+
 <img src="https://komarev.com/ghpvc/?username=mjsimo99&label=Profile%20views&color=0e75b6&style=flat" alt="mjsimo99" />
 
 <a href="https://twitter.com/mohamed70356781" target="_blank"><img src="https://img.shields.io/twitter/follow/mohamed70356781?logo=twitter&style=for-the-badge" alt="mohamed70356781" /></a>
