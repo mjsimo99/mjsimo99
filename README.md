@@ -292,3 +292,4 @@ I'm open to professional opportunities, interesting projects, and collaborations
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:3B82F6&height=120&section=footer" alt="Footer"/>
 
 </div>
+
